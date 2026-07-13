@@ -15,7 +15,7 @@ This Tableau dashboard analyzes India's weather and air quality (AQI) data using
 - Data Visualization
 
 ## Dashboard Preview
-(Add dashboard screenshot here)
+![India Weather Dashboard](Screenshot%202026-07-14%20020152.png)
 
 ## Author
 Dipesh Jadhav
